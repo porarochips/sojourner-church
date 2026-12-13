@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sojourner Church in Bulawayo. Sundays 09:00–10:30 at Coghlan Primary hall.">
+<meta property="og:title" content="Sojourner Church | Bulawayo">
+<meta property="og:description" content="Join us Sundays from 09:00–10:30 in Coghlan Primary hall, Bulawayo.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#004F63">  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sojourner Church | Bulawayo, Zimbabwe</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Montserrat Google Font matching the reference geometric sans-serif & italics -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              deep: '#004F63',
+              bright: '#1D7A96',
+              nav: '#11161A',
+              border: '#1E2A33',
+              ink: '#0A0D10',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Base mobile polish */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+img, svg, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Prevent accidental horizontal scroll from wide cards or tables */
+body {
+  overflow-x: hidden;
+}
+
+/* Comfortable touch targets for nav links and buttons */
+nav a, nav button, .btn, a[role="button"] {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Tablet & phone adjustments */
+@media (max-width: 768px) {
+  /* Collapse multi-column ministry/value grids into a single stack */
+  .grid, .cards-grid, [style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  /* Keep 28px rounded cards readable without cramped margins */
+  .card, section > div {
+    border-radius: 20px;
+    padding: 22px 18px;
+  }
+
+  /* Scale headings cleanly with viewport width */
+  h1 {
+    font-size: clamp(1.75rem, 6.5vw, 2.5rem);
+    line-height: 1.15;
+  }
+
+  h2 {
+    font-size: clamp(1.35rem, 5vw, 1.9rem);
+    line-height: 1.2;
+  }
+
+  /* Mobile menu drawer state */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #11161A;
+    padding: 12px 16px 18px;
+    gap: 6px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    color: #FFFFFF;
+    cursor: pointer;
+  }
+}
+
+@media (min-width: 769px) {
+  .nav-toggle {
+    display: none;
+  }
+}
+    /* Base reset & pure black canvas matching reference screenshots */
+    html,
+    body {
+      background-color: #000000;
+      color: #ffffff;
+      font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    /* Reference rounded feature container geometry (28px radius, ~960px max-width) */
+    .ref-container {
+      width: 100%;
+      max-width: 960px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .ref-card {
+      border-radius: 28px;
+    }
+
+    /* White rounded card replacing the warm beige card from the reference */
+    .ref-white-card {
+      background-color: #ffffff;
+      color: #0a0d10;
+      border-radius: 28px;
+    }
+
+    /* Atmospheric blue-black layered photographic-style value cards with zero broken external images */
+    .ref-overlay-card {
+      position: relative;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 1px solid #1e2a33;
+      background-color: #00121c;
+    }
+
+    .ref-overlay-scrim {
+      position: relative;
+      z-index: 2;
+      background: rgba(0, 18, 28, 0.72);
+    }
+
+    /* Distinct subtle blue-black studio light backdrops per value/banner card */
+    .backdrop-worship {
+      background-image:
+        radial-gradient(ellipse 75% 65% at 52% 28%, rgba(29, 122, 150, 0.48), transparent 68%),
+        linear-gradient(125deg, #020c12 0%, #003140 48%, #04131c 100%);
+    }
+
+    .backdrop-gospel {
+      background-image:
+        radial-gradient(circle at 24% 32%, rgba(29, 122, 150, 0.42), transparent 55%),
+        radial-gradient(circle at 80% 72%, rgba(0, 79, 99, 0.52), transparent 60%),
+        linear-gradient(160deg, #030e15 0%, #002836 55%, #02090e 100%);
+    }
+
+    .backdrop-family {
+      background-image:
+        radial-gradient(ellipse 68% 58% at 72% 25%, rgba(29, 122, 150, 0.46), transparent 65%),
+        linear-gradient(140deg, #04121a 0%, #003b4b 50%, #020b10 100%);
+    }
+
+    .backdrop-mission {
+      background-image:
+        radial-gradient(ellipse 80% 60% at 50% 80%, rgba(29, 122, 150, 0.44), transparent 65%),
+        linear-gradient(180deg, #020a10 0%, #002f3d 52%, #031018 100%);
+    }
+
+    .backdrop-maturity {
+      background-image:
+        radial-gradient(circle at 50% 22%, rgba(29, 122, 150, 0.5), transparent 60%),
+        linear-gradient(145deg, #020b10 0%, #003444 50%, #040d14 100%);
+    }
+
+    /* Subtle architectural grid/arch texture inside overlay cards */
+    .ref-overlay-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      opacity: 0.16;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 64px 64px;
+      pointer-events: none;
+    }
+
+    /* Smooth view transitions */
+    .page-view {
+      display: none;
+      animation: fadeUp 0.24s ease-out;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Reference typography proportions */
+    .ref-section-title {
+      font-size: clamp(1.95rem, 3.6vw, 2.5rem); /* ~40px on desktop */
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+    }
+
+    .ref-card-heading {
+      font-size: clamp(1.45rem, 2.5vw, 1.75rem); /* ~24-28px */
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .ref-body-copy {
+      font-size: clamp(1.0625rem, 1.8vw, 1.25rem); /* ~19-20px */
+      font-weight: 400;
+      line-height: 1.55;
+    }
+
+    /* Custom range slider for sermon audio preview */
+    input[type='range'].sermon-scrubber {
+      accent-color: #1d7a96;
+    }
+  </style>
+</head>
+<body class="bg-black text-white min-h-screen flex flex-col antialiased selection:bg-[#1D7A96] selection:text-white">
+
+  <!-- Reusable SVG Logo Definition matching the Sojourner Church circular emblem -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+    <defs>
+      <!-- Dark-surface emblem (white outer ring, text, and winding S-path) -->
+      <symbol id="sojourner-logo-light" viewBox="0 0 220 220">
+        <circle cx="110" cy="110" r="98" fill="none" stroke="#FFFFFF" stroke-width="6.5" />
+        <text
+          x="110"
+          y="96"
+          text-anchor="middle"
+          fill="#FFFFFF"
+          font-family="Montserrat, sans-serif"
+          font-weight="700"
+          font-size="25.5"
+          letter-spacing="1.2"
+        >SOJOURNER</text>
+        <text
+          x="110"
+          y="120"
+          text-anchor="middle"
+          fill="#FFFFFF"
+          font-family="Montserrat, sans-serif"
+          font-weight="600"
+          font-size="16"
+          letter-spacing="2.4"
+        >CHURCH</text>
+        <!-- Winding S-shaped road/path narrowing toward the horizon -->
+        <path
+          d="M126 128 C96 131, 78 139, 82 148 C86 156, 121 157, 122 168 C123 179, 98 189, 64 192 L117 199 C143 189, 151 175, 145 163 C139 152, 104 150, 102 142 C100 135, 114 131, 136 128 Z"
+          fill="#1D7A96"
+        />
+      </symbol>
+
+      <!-- White-card emblem (deep teal-blue #004F63 matching the uploaded logo exactly) -->
+      <symbol id="sojourner-logo-blue" viewBox="0 0 220 220">
+        <circle cx="110" cy="110" r="98" fill="#FFFFFF" stroke="#004F63" stroke-width="6.5" />
+        <text
+          x="110"
+          y="96"
+          text-anchor="middle"
+          fill="#004F63"
+          font-family="Montserrat, sans-serif"
+          font-weight="700"
+          font-size="25.5"
+          letter-spacing="1.2"
+        >SOJOURNER</text>
+        <text
+          x="110"
+          y="120"
+          text-anchor="middle"
+          fill="#004F63"
+          font-family="Montserrat, sans-serif"
+          font-weight="600"
+          font-size="16"
+          letter-spacing="2.4"
+        >CHURCH</text>
+        <path
+          d="M126 128 C96 131, 78 139, 82 148 C86 156, 121 157, 122 168 C123 179, 98 189, 64 192 L117 199 C143 189, 151 175, 145 163 C139 152, 104 150, 102 142 C100 135, 114 131, 136 128 Z"
+          fill="#004F63"
+        />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Sticky Top Navigation Bar (#11161A with subtle #1E2A33 bottom border, right-aligned single-row links) -->
+  <header class="sticky top-0 z-50 bg-[#11161A] border-b border-[#1E2A33]">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Left Emblem Button -->
+      <button
+        type="button"
+        data-nav="home"
+        class="flex items-center gap-2.5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1D7A96] rounded-xl py-1 pr-2 shrink-0"
+        aria-label="Sojourner Church Home"
+      >
+        <svg class="w-10 h-10 shrink-0" aria-hidden="true">
+          <use href="#sojourner-logo-light"></use>
+        </svg>
+        <span class="hidden sm:inline text-sm font-semibold tracking-wider uppercase text-white whitespace-nowrap">
+          Sojourner Church
+        </span>
+      </button>
+
+      <!-- Desktop Single-Row Right-Aligned Navigation -->
+      <nav class="hidden md:flex items-center justify-end gap-1 lg:gap-2" aria-label="Primary Navigation">
+        <button type="button" data-nav="home" class="nav-link px-3 py-2 rounded-lg text-[15px] font-medium whitespace-nowrap transition-colors text-white bg-[#004F63]">
+          Home
+        </button>
+        <button type="button" data-nav="about" class="nav-link px-3 py-2 rounded-lg text-[15px] font-medium whitespace-nowrap transition-colors text-white/80 hover:text-white hover:bg-[#1E2A33]">
+          About Us
+        </button>
+        <button type="button" data-nav="sermons" class="nav-link px-3 py-2 rounded-lg text-[15px] font-medium whitespace-nowrap transition-colors text-white/80 hover:text-white hover:bg-[#1E2A33]">
+          Sermons
+        </button>
+        <button type="button" data-nav="ministries" class="nav-link px-3 py-2 rounded-lg text-[15px] font-medium whitespace-nowrap transition-colors text-white/80 hover:text-white hover:bg-[#1E2A33]">
+          Ministries
+        </button>
+        <button type="button" data-nav="involved" class="nav-link px-3 py-2 rounded-lg text-[15px] font-medium whitespace-nowrap transition-colors text-white/80 hover:text-white hover:bg-[#1E2A33]">
+          Get Involved
+        </button>
+        <button type="button" data-nav="giving" class="nav-link px-3 py-2 rounded-lg text-[15px] font-medium whitespace-nowrap transition-colors text-white/80 hover:text-white hover:bg-[#1E2A33]">
+          Giving
+        </button>
+        <button type="button" data-nav="contact" class="nav-link px-3 py-2 rounded-lg text-[15px] font-medium whitespace-nowrap transition-colors text-white/80 hover:text-white hover:bg-[#1E2A33]">
+          Contact Us
+        </button>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        id="mobileMenuBtn"
+        type="button"
+        class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-white border border-[#1E2A33] hover:bg-[#1E2A33] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1D7A96]"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+        aria-label="Toggle navigation menu"
+      >
+        <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileNav" class="hidden md:hidden bg-[#11161A] border-t border-[#1E2A33] px-4 py-3">
+      <div class="flex flex-col gap-1.5">
+        <button type="button" data-nav="home" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-base font-medium text-white bg-[#004F63]">
+          Home
+        </button>
+        <button type="button" data-nav="about" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-base font-medium text-white/85 hover:bg-[#1E2A33]">
+          About Us
+        </button>
+        <button type="button" data-nav="sermons" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-base font-medium text-white/85 hover:bg-[#1E2A33]">
+          Sermons
+        </button>
+        <button type="button" data-nav="ministries" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-base font-medium text-white/85 hover:bg-[#1E2A33]">
+          Ministries
+        </button>
+        <button type="button" data-nav="involved" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-base font-medium text-white/85 hover:bg-[#1E2A33]">
+          Get Involved
+        </button>
+        <button type="button" data-nav="giving" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-base font-medium text-white/85 hover:bg-[#1E2A33]">
+          Giving
+        </button>
+        <button type="button" data-nav="contact" class="mobile-nav-link w-full text-left px-4 py-3 rounded-xl text-base font-medium text-white/85 hover:bg-[#1E2A33]">
+          Contact Us
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Canvas -->
+  <main class="flex-1 px-4 sm:px-6 lg:px-8 pt-6 pb-20">
+
+    <!-- =========================================================
+         VIEW 1: HOME (Hero + Full Reference Showcase: Our Name + 5 Values)
+         ========================================================= -->
+    <section id="view-home" class="page-view active space-y-12 sm:space-y-14">
+      <!-- Hero Welcome Banner -->
+      <div class="ref-container ref-overlay-card backdrop-worship">
+        <div class="ref-overlay-scrim px-6 py-12 sm:px-12 sm:py-16 text-center flex flex-col items-center">
+          <svg class="w-28 h-28 sm:w-32 sm:h-32 mb-6" aria-label="Sojourner Church Emblem">
+            <use href="#sojourner-logo-blue"></use>
+          </svg>
+          <h1 class="ref-section-title text-white mb-4">Welcome to Sojourner Church</h1>
+          <p class="ref-body-copy text-white/95 max-w-2xl mx-auto">
+            We are a new church in Bulawayo. We meet in Coghlan Primary School Hall.
+          </p>
+          <p class="ref-body-copy italic text-white/90 mt-1 mb-8">
+            Sundays, 09:00 – 10:30 &middot; Bulawayo, Zimbabwe
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+            <button
+              type="button"
+              data-nav="contact"
+              class="px-6 py-3 rounded-xl bg-[#004F63] hover:bg-[#1D7A96] text-white font-semibold text-base transition-colors border border-[#1D7A96]/60"
+            >
+              Plan Your Visit
+            </button>
+            <button
+              type="button"
+              data-nav="sermons"
+              class="px-6 py-3 rounded-xl bg-white hover:bg-white/90 text-[#004F63] font-semibold text-base transition-colors"
+            >
+              Listen to Sermons
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signature White Rounded "Our Name" Card (exact layout & proportions of Screenshot 1) -->
+      <div id="home-our-name-slot"></div>
+
+      <!-- Signature "Sojourner Church Values:" Section with 5 Stacked Dark Overlay Cards -->
+      <div id="home-values-slot"></div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 2: ABOUT US (Focused Our Name, Values & Gathering Info)
+         ========================================================= -->
+    <section id="view-about" class="page-view space-y-12 sm:space-y-14">
+      <div id="about-our-name-slot"></div>
+
+      <div id="about-values-slot"></div>
+
+      <!-- Sunday Gathering Card -->
+      <div class="ref-container ref-white-card px-6 py-10 sm:px-14 sm:py-12 text-center">
+        <div class="flex justify-center mb-5">
+          <svg class="w-20 h-20" aria-hidden="true">
+            <use href="#sojourner-logo-blue"></use>
+          </svg>
+        </div>
+        <h2 class="ref-card-heading text-[#004F63] mb-3">Gather With Us This Sunday</h2>
+        <p class="ref-body-copy text-[#0A0D10] max-w-2xl mx-auto">
+          Every Sunday morning from <strong>09:00 – 10:30</strong>, we gather together at
+          <strong>Coghlan Primary School Hall</strong> in Bulawayo, Zimbabwe for Christ-centered
+          teaching, singing, prayer, and warm fellowship.
+        </p>
+        <p class="ref-body-copy italic text-[#004F63] mt-3 mb-7">
+          (Everyone is welcome — individuals, students, and families)
+        </p>
+        <button
+          type="button"
+          data-nav="contact"
+          class="px-6 py-3 rounded-xl bg-[#004F63] hover:bg-[#1D7A96] text-white font-semibold text-base transition-colors"
+        >
+          Directions &amp; Contact
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 3: SERMONS (Sojourner Sermons + Apple Podcasts + Preview Player)
+         ========================================================= -->
+    <section id="view-sermons" class="page-view space-y-10 sm:space-y-12">
+      <!-- Sermons Hero Banner -->
+      <div class="ref-container ref-overlay-card backdrop-gospel">
+        <div class="ref-overlay-scrim px-6 py-12 sm:px-12 sm:py-16 text-center">
+          <h1 class="ref-section-title text-white mb-4">Sojourner Sermons</h1>
+          <p class="ref-body-copy text-white/95 max-w-2xl mx-auto mb-7">
+            Catch up on weekly biblical teaching recorded at Coghlan Primary School Hall in Bulawayo.
+          </p>
+          <a
+            href="https://podcasts.apple.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-3 px-6 py-3.5 rounded-xl bg-[#004F63] hover:bg-[#1D7A96] text-white font-semibold text-base transition-colors border border-[#1D7A96]/60"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18a2 2 0 100-4 2 2 0 000 4zm0 0v3m-4.95-2.05a7 7 0 119.9 0M4.22 19.78a11 11 0 1115.56 0" />
+            </svg>
+            <span>Listen on Apple Podcasts</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Interactive Audio Preview Player Bar -->
+      <div class="ref-container ref-white-card px-6 py-7 sm:px-10 sm:py-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
+          <div class="text-center sm:text-left">
+            <p class="text-xs font-bold uppercase tracking-widest text-[#1D7A96]">Audio Preview Player</p>
+            <h2 id="playerTitle" class="text-xl sm:text-2xl font-bold text-[#004F63] mt-0.5">
+              Pilgrims With a Living Hope
+            </h2>
+            <p id="playerMeta" class="text-sm sm:text-base italic text-[#0A0D10]/80">
+              1 Peter 1:1–9 &middot; Series: Sojourners &amp; Exiles
+            </p>
+          </div>
+          <button
+            id="playToggleBtn"
+            type="button"
+            class="self-center sm:self-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#004F63] hover:bg-[#1D7A96] text-white font-semibold text-base transition-colors min-w-[140px]"
+          >
+            <svg id="playIcon" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+            <svg id="pauseIcon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M6 5h4v14H6zm8 0h4v14h-4z" />
+            </svg>
+            <span id="playBtnText">Play</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <span id="playerCurrentTime" class="text-xs font-semibold tabular-nums text-[#0A0D10] w-10">0:00</span>
+          <input
+            id="playerScrubber"
+            type="range"
+            min="0"
+            max="30"
+            value="0"
+            step="0.1"
+            class="sermon-scrubber w-full cursor-pointer"
+            aria-label="Sermon preview progress"
+          />
+          <span class="text-xs font-semibold tabular-nums text-[#0A0D10] w-10 text-right">0:30</span>
+        </div>
+        <p class="text-xs italic text-[#0A0D10]/70 text-center mt-3">
+          Synthesized ambient chime preview plays locally in your browser; replace with full MP3 sermon recordings anytime.
+        </p>
+      </div>
+
+      <!-- Series Filter Pills -->
+      <div class="ref-container flex flex-wrap items-center justify-center gap-2.5">
+        <button type="button" data-series="all" class="series-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#004F63] text-white border border-[#1D7A96]">
+          All Series
+        </button>
+        <button type="button" data-series="Sojourners & Exiles" class="series-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#11161A] text-white/85 border border-[#1E2A33] hover:border-[#1D7A96]">
+          Sojourners &amp; Exiles
+        </button>
+        <button type="button" data-series="The Gospel in Bulawayo" class="series-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#11161A] text-white/85 border border-[#1E2A33] hover:border-[#1D7A96]">
+          The Gospel in Bulawayo
+        </button>
+        <button type="button" data-series="Walking With Jesus" class="series-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#11161A] text-white/85 border border-[#1E2A33] hover:border-[#1D7A96]">
+          Walking With Jesus
+        </button>
+      </div>
+
+      <!-- Sermon Cards Grid -->
+      <div id="sermonCardsGrid" class="ref-container grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 4: MINISTRIES (Exact layout matching Screenshots 7 & 8)
+         ========================================================= -->
+    <section id="view-ministries" class="page-view space-y-12">
+      <!-- Top Dark Rounded Hero Banner ("Ministries") -->
+      <div class="ref-container ref-overlay-card backdrop-family">
+        <div class="ref-overlay-scrim px-6 py-16 sm:px-12 sm:py-24 text-center">
+          <h1 class="ref-section-title text-white">Ministries</h1>
+        </div>
+      </div>
+
+      <!-- 3-Column Row of White Rounded Cards -->
+      <div class="ref-container grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="ref-white-card px-6 py-9 text-center flex flex-col justify-center">
+          <h2 class="ref-card-heading text-[#004F63] mb-1.5">Sojourner Kids</h2>
+          <p class="text-lg italic text-[#0A0D10]">3-12 Years Old</p>
+        </div>
+        <div class="ref-white-card px-6 py-9 text-center flex flex-col justify-center">
+          <h2 class="ref-card-heading text-[#004F63] mb-1.5">Sojourner Youth</h2>
+          <p class="text-lg italic text-[#0A0D10]">13-18 Years Old</p>
+        </div>
+        <div class="ref-white-card px-6 py-9 text-center flex flex-col justify-center">
+          <h2 class="ref-card-heading text-[#004F63] mb-1.5">Annual Camp &amp; Community Groups</h2>
+          <p class="text-lg italic text-[#0A0D10]">Fellowship across Bulawayo</p>
+        </div>
+      </div>
+
+      <!-- Kids Ministry + "3 intentional values" Dark Backdrop Section -->
+      <div class="ref-container ref-overlay-card backdrop-maturity">
+        <div class="ref-overlay-scrim px-5 py-10 sm:px-10 sm:py-14 space-y-10">
+          <!-- Centered White Rounded Kids Ministry Card -->
+          <div class="ref-white-card px-6 py-9 sm:px-12 sm:py-11 text-center max-w-[820px] mx-auto">
+            <h2 class="ref-card-heading text-[#004F63] mb-1">Sojourner Kids</h2>
+            <p class="text-lg sm:text-xl font-bold italic text-[#0A0D10] mb-4">
+              Welcome to our Kids Ministry
+            </p>
+            <p class="ref-body-copy text-[#0A0D10]">
+              At Sojourner Kids our goal is to partner with parents. We know we only have a few
+              hours a year with the kids on Sundays compared to what parents have every day at
+              home. Our hope is to teach the kids the basics of their faith and resource the
+              parents to have God centered conversations at home.
+            </p>
+          </div>
+
+          <!-- Centered Section Heading -->
+          <h2 class="ref-section-title text-white text-center">3 intentional values</h2>
+
+          <!-- 3-Column Row of White Rounded Value Cards: SAFE, LEARNING, FUN -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="ref-white-card px-6 py-9 text-center">
+              <h3 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-[#004F63] mb-4">
+                SAFE
+              </h3>
+              <p class="text-[17px] leading-relaxed text-[#0A0D10]">
+                We know as parents the safety of your kids is deeply important. Every Sunday
+                morning at Coghlan Primary School Hall uses clear check-in and trusted leaders.
+              </p>
+            </div>
+            <div class="ref-white-card px-6 py-9 text-center">
+              <h3 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-[#004F63] mb-4">
+                LEARNING
+              </h3>
+              <p class="text-[17px] leading-relaxed text-[#0A0D10]">
+                What children learn will shape how they see Jesus and the world. We walk through
+                Scripture in simple, memorable ways built for young hearts.
+              </p>
+            </div>
+            <div class="ref-white-card px-6 py-9 text-center">
+              <h3 class="text-xl sm:text-2xl font-bold uppercase tracking-wide text-[#004F63] mb-4">
+                FUN
+              </h3>
+              <p class="text-[17px] leading-relaxed text-[#0A0D10]">
+                We want church to be a place kids love coming back to every week—filled with joy,
+                warm friendships, games, and creative storytelling.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 5: GET INVOLVED
+         ========================================================= -->
+    <section id="view-involved" class="page-view space-y-10">
+      <div class="text-center pt-2">
+        <h1 class="ref-section-title text-white">Get Involved</h1>
+      </div>
+
+      <div class="ref-container ref-white-card px-6 py-10 sm:px-14 sm:py-12 text-center space-y-8">
+        <p class="ref-body-copy text-[#0A0D10] max-w-2xl mx-auto">
+          As a new church plant in Bulawayo, every pair of hands helps build a welcoming Sunday
+          home at Coghlan Primary School Hall.
+        </p>
+
+        <div class="space-y-7 pt-2">
+          <div>
+            <h2 class="ref-card-heading text-[#004F63] mb-1.5">Hospitality &amp; Hall Setup</h2>
+            <p class="ref-body-copy text-[#0A0D10]">
+              Arrive early before 09:00 to set up chairs, signage, tea, and greet newcomers with a warm smile.
+            </p>
+            <p class="ref-body-copy italic text-[#004F63] mt-1">(Sunday Mornings)</p>
+          </div>
+
+          <div>
+            <h2 class="ref-card-heading text-[#004F63] mb-1.5">Sojourner Kids Team</h2>
+            <p class="ref-body-copy text-[#0A0D10]">
+              Serve alongside parents to teach Bible stories, lead crafts, and care for children ages 3–12.
+            </p>
+            <p class="ref-body-copy italic text-[#004F63] mt-1">(Next Generation Focus)</p>
+          </div>
+
+          <div>
+            <h2 class="ref-card-heading text-[#004F63] mb-1.5">Worship &amp; Audio</h2>
+            <p class="ref-body-copy text-[#0A0D10]">
+              Help lead congregational singing, manage sound in the school hall, and record Sojourner Sermons.
+            </p>
+            <p class="ref-body-copy italic text-[#004F63] mt-1">(Sundays &amp; Podcast Team)</p>
+          </div>
+        </div>
+
+        <div class="pt-2">
+          <button
+            type="button"
+            data-nav="contact"
+            class="px-7 py-3.5 rounded-xl bg-[#004F63] hover:bg-[#1D7A96] text-white font-semibold text-base transition-colors"
+          >
+            Join a Serving Team
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 6: GIVING (Clearly marked sample placeholders ready to customize)
+         ========================================================= -->
+    <section id="view-giving" class="page-view space-y-10">
+      <div class="text-center pt-2">
+        <h1 class="ref-section-title text-white">Giving</h1>
+      </div>
+
+      <div class="ref-container ref-white-card px-6 py-10 sm:px-14 sm:py-12 text-center space-y-6">
+        <h2 class="ref-card-heading text-[#004F63]">Generosity for the Mission in Bulawayo</h2>
+        <p class="ref-body-copy text-[#0A0D10] max-w-2xl mx-auto">
+          Your cheerful generosity supports weekly gatherings at Coghlan Primary School Hall,
+          Sojourner Kids resources, and gospel outreach across our city.
+        </p>
+        <p class="text-sm italic text-[#004F63] bg-[#004F63]/10 border border-[#004F63]/25 rounded-xl px-4 py-2.5 inline-block">
+          Note: Account details below are sample placeholders ready to be updated with official church details.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-3 text-left">
+          <div class="rounded-2xl border border-[#004F63]/20 p-6 bg-[#004F63]/[0.03]">
+            <h3 class="text-xl font-bold text-[#004F63] mb-3">Local Bank / EcoCash (Sample)</h3>
+            <dl class="space-y-1.5 text-[16px] text-[#0A0D10]">
+              <div><dt class="inline font-semibold">Account Name:</dt> <dd class="inline">Sojourner Church Bulawayo (Sample)</dd></div>
+              <div><dt class="inline font-semibold">Bank:</dt> <dd class="inline">[Your Zimbabwe Bank Name]</dd></div>
+              <div><dt class="inline font-semibold">USD Account:</dt> <dd class="inline">0000 0000 0000</dd></div>
+              <div><dt class="inline font-semibold">Reference:</dt> <dd class="inline">Tithe / Offering</dd></div>
+            </dl>
+          </div>
+
+          <div class="rounded-2xl border border-[#004F63]/20 p-6 bg-[#004F63]/[0.03]">
+            <h3 class="text-xl font-bold text-[#004F63] mb-3">International Giving (Sample)</h3>
+            <dl class="space-y-1.5 text-[16px] text-[#0A0D10]">
+              <div><dt class="inline font-semibold">Beneficiary:</dt> <dd class="inline">Sojourner Church Bulawayo (Sample)</dd></div>
+              <div><dt class="inline font-semibold">SWIFT / BIC:</dt> <dd class="inline">[BANKZWHAXXX]</dd></div>
+              <div><dt class="inline font-semibold">Currency:</dt> <dd class="inline">USD / ZAR / GBP</dd></div>
+              <div><dt class="inline font-semibold">Reference:</dt> <dd class="inline">Sojourner Mission</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 7: CONTACT US (Working visit-planning & message form)
+         ========================================================= -->
+    <section id="view-contact" class="page-view space-y-10">
+      <div class="text-center pt-2">
+        <h1 class="ref-section-title text-white">Contact Us</h1>
+      </div>
+
+      <div class="ref-container ref-white-card px-6 py-10 sm:px-14 sm:py-12">
+        <div class="text-center mb-8">
+          <h2 class="ref-card-heading text-[#004F63] mb-2">Plan Your Visit</h2>
+          <p class="ref-body-copy text-[#0A0D10]">
+            Coghlan Primary School Hall &middot; Bulawayo, Zimbabwe
+          </p>
+          <p class="ref-body-copy italic text-[#004F63]">
+            Sundays, 09:00 – 10:30
+          </p>
+        </div>
+
+        <form id="contactForm" class="max-w-xl mx-auto space-y-5" novalidate>
+          <div>
+            <label for="visitorName" class="block text-sm font-semibold text-[#0A0D10] mb-1.5">
+              Full Name
+            </label>
+            <input
+              id="visitorName"
+              name="visitorName"
+              type="text"
+              required
+              placeholder="e.g. Tendai Moyo"
+              class="w-full px-4 py-3 rounded-xl border border-[#004F63]/35 text-[#0A0D10] focus:outline-none focus:ring-2 focus:ring-[#1D7A96]"
+            />
+          </div>
+
+          <div>
+            <label for="visitorEmail" class="block text-sm font-semibold text-[#0A0D10] mb-1.5">
+              Email or Phone Number
+            </label>
+            <input
+              id="visitorEmail"
+              name="visitorEmail"
+              type="text"
+              required
+              placeholder="e.g. tendai@example.com or +263 77 000 0000"
+              class="w-full px-4 py-3 rounded-xl border border-[#004F63]/35 text-[#0A0D10] focus:outline-none focus:ring-2 focus:ring-[#1D7A96]"
+            />
+          </div>
+
+          <div>
+            <label for="visitType" class="block text-sm font-semibold text-[#0A0D10] mb-1.5">
+              How Can We Help?
+            </label>
+            <select
+              id="visitType"
+              name="visitType"
+              class="w-full px-4 py-3 rounded-xl border border-[#004F63]/35 bg-white text-[#0A0D10] focus:outline-none focus:ring-2 focus:ring-[#1D7A96]"
+            >
+              <option value="visit">Plan a Sunday visit (09:00 – 10:30)</option>
+              <option value="kids">Ask about Sojourner Kids (3–12 Years Old)</option>
+              <option value="serve">Join a serving team</option>
+              <option value="prayer">Share a question or prayer request</option>
+            </select>
+          </div>
+          <!-- 1. First-time visitor card (Home & Contact Us) -->
+<div class="card">
+  <h2>Plan Your Sunday</h2>
+  <p><strong>Service time:</strong> Sundays, 09:00–10:30</p>
+  <p><strong>Venue:</strong> Coghlan Primary School Hall, Bulawayo</p>
+  <p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Coghlan+Primary+School+Bulawayo" target="_blank" rel="noopener">
+      Open Directions
+    </a>
+    <a class="btn" href="https://wa.me/2637XXXXXXXX?text=Hi%20Sojourner%20Church%2C%20I%27m%20planning%20to%20visit%20this%20Sunday." target="_blank" rel="noopener">
+      Message on WhatsApp
+    </a>
+  </p>
+</div>
+
+<!-- 2. Sermon podcast quick-links (Sermons section) -->
+<div class="card">
+  <h2>Listen to Sojourner Sermons</h2>
+  <p>Catch up on recent Sunday teaching during the week.</p>
+  <p>
+    <a class="btn" href="YOUR_APPLE_PODCASTS_URL" target="_blank" rel="noopener">Apple Podcasts</a>
+    <a class="btn" href="YOUR_SPOTIFY_OR_YOUTUBE_URL" target="_blank" rel="noopener">Other Platforms</a>
+  </p>
+</div>
+
+<!-- 3. Giving details with one-tap copy (Giving section) -->
+<div class="card">
+  <h2>Giving</h2>
+  <p><strong>Account / EcoCash / InnBucks:</strong> <span id="giving-ref">REPLACE-WITH-VERIFIED-DETAILS</span></p>
+  <button type="button" class="btn" onclick="copyGivingDetails()">Copy Details</button>
+  <span id="copy-status" aria-live="polite"></span>
+</div>
+
+<script>
+  async function copyGivingDetails() {
+    const text = document.getElementById('giving-ref')?.textContent?.trim();
+    const status = document.getElementById('copy-status');
+    if (!text || !navigator.clipboard) return;
+    await navigator.clipboard.writeText(text);
+    if (status) status.textContent = 'Copied';
+  }
+</script>
+
+          <div>
+            <label for="visitorMessage" class="block text-sm font-semibold text-[#0A0D10] mb-1.5">
+              Message
+            </label>
+            <textarea
+              id="visitorMessage"
+              name="visitorMessage"
+              rows="4"
+              required
+              placeholder="Let us know if you're visiting this Sunday or have any questions..."
+              class="w-full px-4 py-3 rounded-xl border border-[#004F63]/35 text-[#0A0D10] focus:outline-none focus:ring-2 focus:ring-[#1D7A96]"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-3.5 rounded-xl bg-[#004F63] hover:bg-[#1D7A96] text-white font-semibold text-base transition-colors"
+          >
+            Send Message
+          </button>
+
+          <!-- Inline Confirmation / Validation Feedback (never using alert/confirm) -->
+          <div id="contactFeedback" class="hidden rounded-xl px-4 py-3.5 text-sm font-medium text-center" role="status"></div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Clean Footer on Black Canvas -->
+  <footer class="border-t border-[#1E2A33] bg-[#11161A] py-10 px-4 sm:px-6 lg:px-8">
+    <div class="ref-container flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+      <div class="flex items-center gap-3">
+        <svg class="w-11 h-11 shrink-0" aria-hidden="true">
+          <use href="#sojourner-logo-light"></use>
+        </svg>
+        <div>
+          <p class="font-bold text-white tracking-wide uppercase text-sm">Sojourner Church</p>
+          <p class="text-sm text-white/75">Coghlan Primary School Hall &middot; Bulawayo, Zimbabwe</p>
+        </div>
+      </div>
+      <div class="text-sm text-white/75">
+        <p>Sundays, 09:00 – 10:30</p>
+        <p class="italic text-[#1D7A96] mt-0.5">Sojourner Sermons &middot; Apple Podcasts</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reusable HTML Templates for the Reference "Our Name" Card & 5 Stacked Value Cards -->
+  <template id="ourNameTemplate">
+    <div class="ref-white-card px-6 py-10 sm:px-14 sm:py-12 text-center">
+      <h2 class="ref-section-title text-[#004F63] mb-8">Our Name</h2>
+
+      <div class="space-y-8 max-w-[820px] mx-auto">
+        <div>
+          <h3 class="ref-card-heading text-[#004F63] mb-1.5">Sojourner</h3>
+          <p class="ref-body-copy text-[#0A0D10]">
+            The focus ought to be entirely on our King Jesus and what He has called us to be
+            as pilgrims following Him together, trusting that this city belongs to Him.
+          </p>
+          <p class="ref-body-copy italic text-[#004F63] mt-1">(Upward Focus)</p>
+        </div>
+
+        <div>
+          <h3 class="ref-card-heading text-[#004F63] mb-1.5">Bulawayo</h3>
+          <p class="ref-body-copy text-[#0A0D10]">
+            Our mission is to reach the people of Bulawayo and beyond that are far from God
+            and invite them to a meaningful relationship with Him.
+          </p>
+          <p class="ref-body-copy italic text-[#004F63] mt-1">(Outward Focus)</p>
+        </div>
+
+        <div>
+          <h3 class="ref-card-heading text-[#004F63] mb-1.5">Church</h3>
+          <p class="ref-body-copy text-[#0A0D10]">
+            Our hearts should be towards fellowship with one another within the context of
+            our own church and other churches within the city.
+          </p>
+          <p class="ref-body-copy italic text-[#004F63] mt-1">(Inward Focus)</p>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template id="valuesTemplate">
+    <div class="space-y-10 sm:space-y-12">
+      <h2 class="ref-section-title text-white text-center">Sojourner Church Values:</h2>
+
+      <!-- 1. God Centered -->
+      <article class="ref-overlay-card backdrop-worship">
+        <div class="ref-overlay-scrim px-6 py-14 sm:px-14 sm:py-20 text-center">
+          <div class="max-w-[780px] mx-auto space-y-6">
+            <h3 class="ref-card-heading text-white">God Centered</h3>
+            <p class="ref-body-copy text-white/95">
+              We believe that a God-centered mindset begins with a radical starting point, namely,
+              God. God is the basic given reality in the universe. He was there before we or
+              anything else was in existence. He is simply the most absolute reality.
+            </p>
+            <p class="ref-body-copy text-white/95">
+              And so, the God-centered mindset or life starts with the assumption that God exists
+              and that His glory shapes every moment of our worship and everyday life.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Gospel Shaped -->
+      <article class="ref-overlay-card backdrop-gospel">
+        <div class="ref-overlay-scrim px-6 py-14 sm:px-14 sm:py-20 text-center">
+          <div class="max-w-[780px] mx-auto space-y-6">
+            <h3 class="ref-card-heading text-white">Gospel Shaped</h3>
+            <p class="ref-body-copy text-white/95">
+              The Gospel is Jesus, and it is this aspect we believe should define who we are and
+              how we live our lives. We are not a community that is firstly defined by a natural
+              world-view and lifestyle, but by a supernatural one.
+            </p>
+            <p class="ref-body-copy text-white/95">
+              This expression should be found in the gospel bringing people together because the
+              gospel changes people. It is the gospel in us that draws us to Christ, engages us
+              with people and determines our actions.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Family Focused -->
+      <article class="ref-overlay-card backdrop-family">
+        <div class="ref-overlay-scrim px-6 py-14 sm:px-14 sm:py-20 text-center">
+          <div class="max-w-[780px] mx-auto space-y-6">
+            <h3 class="ref-card-heading text-white">Family Focused</h3>
+            <p class="ref-body-copy text-white/95">
+              We value families both natural families and the church as a spiritual family and
+              consider these to be the building blocks of society as well as the place where values
+              are imparted or not imparted to the next generation.
+            </p>
+            <p class="ref-body-copy text-white/95">
+              We live to serve every member of every family in our sphere of influence with
+              biblical truth that will establish strong spiritual foundations leading to
+              transformed individuals, families and society.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Mission Minded -->
+      <article class="ref-overlay-card backdrop-mission">
+        <div class="ref-overlay-scrim px-6 py-14 sm:px-14 sm:py-20 text-center">
+          <div class="max-w-[780px] mx-auto space-y-6">
+            <h3 class="ref-card-heading text-white">Mission Minded</h3>
+            <p class="ref-body-copy text-white/95">
+              Not only do we value people in the church, but we want to value people “outside” of
+              the church family. The church of Jesus Christ can only really be fruitful when we
+              love those who do not share our love we have for Christ.
+            </p>
+            <p class="ref-body-copy text-white/95">
+              A mission-minded church is made up of people who are informed about what God is doing
+              in our world and are eager to let their lives be used to make a difference in any
+              given situation; whether local or beyond.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. Maturity Motivated -->
+      <article class="ref-overlay-card backdrop-maturity">
+        <div class="ref-overlay-scrim px-6 py-14 sm:px-14 sm:py-20 text-center">
+          <div class="max-w-[780px] mx-auto space-y-6">
+            <h3 class="ref-card-heading text-white">Maturity Motivated</h3>
+            <p class="ref-body-copy text-white/95">
+              We believe in the joy of seeing people grow in their relationship with God and
+              therefore live to help individuals move towards maturity in Christ.
+            </p>
+            <p class="ref-body-copy text-white/95">
+              Discipleship is not a program operated in the church but a simple lifestyle that
+              encourages all people to follow Christ and help others to do the same.
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </template>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Mount shared "Our Name" and "Sojourner Church Values" sections into Home and About views
+      function mountSharedSections() {
+        try {
+          const ourNameTpl = document.getElementById('ourNameTemplate');
+          const valuesTpl = document.getElementById('valuesTemplate');
+
+          ['home-our-name-slot', 'about-our-name-slot'].forEach((id) => {
+            const target = document.getElementById(id);
+            if (target && ourNameTpl) {
+              target.appendChild(ourNameTpl.content.cloneNode(true));
+            }
+          });
+
+          ['home-values-slot', 'about-values-slot'].forEach((id) => {
+            const target = document.getElementById(id);
+            if (target && valuesTpl) {
+              target.appendChild(valuesTpl.content.cloneNode(true));
+            }
+          });
+        } catch (err) {
+          console.error('Error mounting shared sections:', err);
+        }
+      }
+
+      // Client-side page view navigation
+      const validViews = ['home', 'about', 'sermons', 'ministries', 'involved', 'giving', 'contact'];
+      const mobileNav = document.getElementById('mobileNav');
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const menuIconOpen = document.getElementById('menuIconOpen');
+      const menuIconClose = document.getElementById('menuIconClose');
+
+      function setMobileMenu(open) {
+        if (!mobileNav || !mobileMenuBtn) return;
+        mobileNav.classList.toggle('hidden', !open);
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        menuIconOpen.classList.toggle('hidden', open);
+        menuIconClose.classList.toggle('hidden', !open);
+      }
+
+      function navigateTo(viewName) {
+        const targetView = validViews.includes(viewName) ? viewName : 'home';
+
+        document.querySelectorAll('.page-view').forEach((section) => {
+          section.classList.toggle('active', section.id === 'view-' + targetView);
+        });
+
+        document.querySelectorAll('.nav-link').forEach((btn) => {
+          const active = btn.getAttribute('data-nav') === targetView;
+          btn.classList.toggle('bg-[#004F63]', active);
+          btn.classList.toggle('text-white', active);
+          btn.classList.toggle('text-white/80', !active);
+        });
+
+        document.querySelectorAll('.mobile-nav-link').forEach((btn) => {
+          const active = btn.getAttribute('data-nav') === targetView;
+          btn.classList.toggle('bg-[#004F63]', active);
+          btn.classList.toggle('text-white', active);
+          btn.classList.toggle('text-white/85', !active);
+        });
+
+        setMobileMenu(false);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      document.addEventListener('click', (e) => {
+        const navBtn = e.target.closest('[data-nav]');
+        if (navBtn) {
+          navigateTo(navBtn.getAttribute('data-nav'));
+        }
+      });
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isOpen = !mobileNav.classList.contains('hidden');
+          setMobileMenu(!isOpen);
+        });
+      }
+
+      // Sermons dataset, series filter, and Web Audio preview player
+      const sermons = [
+        {
+          id: 's1',
+          title: 'Pilgrims With a Living Hope',
+          scripture: '1 Peter 1:1–9',
+          series: 'Sojourners & Exiles',
+          date: '6 Dec 2026',
+          freq: 261.63,
+        },
+        {
+          id: 's2',
+          title: 'Seeking the Peace of Bulawayo',
+          scripture: 'Jeremiah 29:4–7',
+          series: 'The Gospel in Bulawayo',
+          date: '29 Nov 2026',
+          freq: 293.66,
+        },
+        {
+          id: 's3',
+          title: 'Called to Be Holy in Everyday Life',
+          scripture: '1 Peter 1:13–21',
+          series: 'Sojourners & Exiles',
+          date: '22 Nov 2026',
+          freq: 329.63,
+        },
+        {
+          id: 's4',
+          title: 'Follow Me: The Road of Discipleship',
+          scripture: 'Mark 8:34–38',
+          series: 'Walking With Jesus',
+          date: '15 Nov 2026',
+          freq: 392.0,
+        },
+      ];
+
+      let activeSeries = 'all';
+      let currentSermon = sermons[0];
+      let isPlaying = false;
+      let elapsed = 0;
+      let timerId = null;
+      let audioCtx = null;
+      let oscNode = null;
+      let gainNode = null;
+
+      const sermonGrid = document.getElementById('sermonCardsGrid');
+      const playerTitle = document.getElementById('playerTitle');
+      const playerMeta = document.getElementById('playerMeta');
+      const playToggleBtn = document.getElementById('playToggleBtn');
+      const playIcon = document.getElementById('playIcon');
+      const pauseIcon = document.getElementById('pauseIcon');
+      const playBtnText = document.getElementById('playBtnText');
+      const scrubber = document.getElementById('playerScrubber');
+      const currentTimeEl = document.getElementById('playerCurrentTime');
+
+      function formatSec(sec) {
+        const whole = Math.max(0, Math.floor(sec));
+        return '0:' + String(whole).padStart(2, '0');
+      }
+
+      function stopPreviewAudio() {
+        isPlaying = false;
+        if (timerId) {
+          clearInterval(timerId);
+          timerId = null;
+        }
+        try {
+          if (oscNode) {
+            oscNode.stop();
+            oscNode.disconnect();
+            oscNode = null;
+          }
+          if (gainNode) {
+            gainNode.disconnect();
+            gainNode = null;
+          }
+        } catch (_err) {
+          // Audio node already stopped
+        }
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+        playBtnText.textContent = 'Play';
+      }
+
+      function startPreviewAudio() {
+        try {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (AudioContextClass) {
+            if (!audioCtx) audioCtx = new AudioContextClass();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            oscNode = audioCtx.createOscillator();
+            gainNode = audioCtx.createGain();
+            oscNode.type = 'sine';
+            oscNode.frequency.setValueAtTime(currentSermon.freq, audioCtx.currentTime);
+            gainNode.gain.setValueAtTime(0.035, audioCtx.currentTime);
+            oscNode.connect(gainNode);
+            gainNode.connect(audioCtx.destination);
+            oscNode.start();
+          }
+        } catch (err) {
+          console.warn('Web Audio preview unavailable:', err);
+        }
+
+        isPlaying = true;
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+        playBtnText.textContent = 'Pause';
+
+        timerId = setInterval(() => {
+          elapsed += 0.1;
+          if (elapsed >= 30) {
+            elapsed = 0;
+            scrubber.value = '0';
+            currentTimeEl.textContent = '0:00';
+            stopPreviewAudio();
+            return;
+          }
+          scrubber.value = elapsed.toFixed(1);
+          currentTimeEl.textContent = formatSec(elapsed);
+        }, 100);
+      }
+
+      function renderSermons() {
+        if (!sermonGrid) return;
+        const filtered =
+          activeSeries === 'all' ? sermons : sermons.filter((s) => s.series === activeSeries);
+
+        sermonGrid.innerHTML = filtered
+          .map(
+            (s) => `
+          <article class="ref-white-card px-7 py-8 text-center flex flex-col justify-between gap-4">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-[#1D7A96] mb-1.5">${s.series}</p>
+              <h3 class="text-xl sm:text-2xl font-bold text-[#004F63] mb-1.5">${s.title}</h3>
+              <p class="text-base italic text-[#0A0D10]/85">${s.scripture} &middot; ${s.date}</p>
+            </div>
+            <div>
+              <button
+                type="button"
+                data-play-sermon="${s.id}"
+                class="px-5 py-2.5 rounded-xl bg-[#004F63] hover:bg-[#1D7A96] text-white font-semibold text-sm transition-colors"
+              >
+                Preview Sermon
+              </button>
+            </div>
+          </article>
+        `
+          )
+          .join('');
+      }
+
+      if (playToggleBtn) {
+        playToggleBtn.addEventListener('click', () => {
+          if (isPlaying) stopPreviewAudio();
+          else startPreviewAudio();
+        });
+      }
+
+      if (scrubber) {
+        scrubber.addEventListener('input', () => {
+          elapsed = parseFloat(scrubber.value) || 0;
+          currentTimeEl.textContent = formatSec(elapsed);
+        });
+      }
+
+      document.addEventListener('click', (e) => {
+        const seriesBtn = e.target.closest('.series-filter');
+        if (seriesBtn) {
+          activeSeries = seriesBtn.getAttribute('data-series');
+          document.querySelectorAll('.series-filter').forEach((b) => {
+            const match = b.getAttribute('data-series') === activeSeries;
+            b.className = match
+              ? 'series-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#004F63] text-white border border-[#1D7A96]'
+              : 'series-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#11161A] text-white/85 border border-[#1E2A33] hover:border-[#1D7A96]';
+          });
+          renderSermons();
+        }
+
+        const sermonBtn = e.target.closest('[data-play-sermon]');
+        if (sermonBtn) {
+          const found = sermons.find((s) => s.id === sermonBtn.getAttribute('data-play-sermon'));
+          if (found) {
+            stopPreviewAudio();
+            currentSermon = found;
+            elapsed = 0;
+            scrubber.value = '0';
+            currentTimeEl.textContent = '0:00';
+            playerTitle.textContent = found.title;
+            playerMeta.textContent = `${found.scripture} · Series: ${found.series}`;
+            startPreviewAudio();
+          }
+        }
+      });
+
+      // Contact / Visit-Planning Form Handler
+      const contactForm = document.getElementById('contactForm');
+      const contactFeedback = document.getElementById('contactFeedback');
+
+      if (contactForm && contactFeedback) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('visitorName').value.trim();
+          const contact = document.getElementById('visitorEmail').value.trim();
+          const message = document.getElementById('visitorMessage').value.trim();
+
+          if (!name || !contact || !message) {
+            contactFeedback.className =
+              'rounded-xl px-4 py-3.5 text-sm font-medium text-center bg-black text-white';
+            contactFeedback.textContent =
+              'Please fill in your name, email or phone number, and a short message.';
+            return;
+          }
+
+          contactFeedback.className =
+            'rounded-xl px-4 py-3.5 text-sm font-medium text-center bg-[#004F63] text-white';
+          contactFeedback.textContent = `Thank you, ${name}. We look forward to welcoming you at Coghlan Primary School Hall on Sunday (09:00 – 10:30).`;
+          contactForm.reset();
+        });
+      }
+
+      mountSharedSections();
+      renderSermons();
+    })();
+  </script>
+  <script>
+  const toggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
+
+  if (toggle && navLinks) {
+    toggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    navLinks.querySelectorAll('a, button').forEach((item) => {
+      item.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+</script>
+</body>
+</html>
