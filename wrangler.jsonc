@@ -1,0 +1,16 @@
+{
+  "name": "sojourner-church",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-14",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sojourner-db",
+      "database_id": "4abd773c-50f1-474d-b63b-172d65ac60d5"
+    }
+  ]
+}
