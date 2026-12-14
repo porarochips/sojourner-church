@@ -778,7 +778,7 @@ nav a, nav button, .btn, a[role="button"] {
           </p>
         </div>
 
-        <form id="contactForm" action="https://formspree.io/f/mpprdlnq" method="POST" class="max-w-xl mx-auto space-y-5" novalidate></form>
+        <form id="contactForm" action="https://formspree.io/f/mpprdlnq" method="POST" class="max-w-xl mx-auto space-y-5" novalidate>
           <div>
             <label for="visitorName" class="block text-sm font-semibold text-[#0A0D10] mb-1.5">
               Full Name
@@ -1328,7 +1328,7 @@ nav a, nav button, .btn, a[role="button"] {
       const contactFeedback = document.getElementById('contactFeedback');
 
       if (contactForm && contactFeedback) {
-        contactForm.addEventListener('submit', (e) => {
+        contactForm.addEventListener('submit', async (e) => {
           e.preventDefault();
           const name = document.getElementById('visitorName').value.trim();
           const contact = document.getElementById('visitorEmail').value.trim();
@@ -1340,6 +1340,22 @@ nav a, nav button, .btn, a[role="button"] {
             contactFeedback.textContent =
               'Please fill in your name, email or phone number, and a short message.';
             return;
+          }
+
+          try {
+            await fetch('/api/submit', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                category: 'signin',
+                full_name: name,
+                email: contact.includes('@') ? contact : '',
+                phone: contact.includes('@') ? '' : contact,
+                notes: message,
+              }),
+            });
+          } catch (_) {
+            // Keep Formspree flow running even if the DB request fails
           }
 
           contactFeedback.className =
