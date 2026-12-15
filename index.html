@@ -517,72 +517,22 @@ nav a, nav button, .btn, a[role="button"] {
           </a>
         </div>
       </div>
+      <!-- RSS.com Live Sermon Playlist Player -->
+        <!-- RSS.com Live Sermon Playlist Player -->
+  <div class="ref-container ref-white-card p-4 sm:p-6 overflow-hidden">
+    <iframe
+      src="https://player.rss.com/sojourner-church/latest?theme=light&v=3"
+      title="Sojourner Church"
+      width="100%"
+      height="202"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+      scrolling="no"
+    ></iframe>
+  </div>
+</section>
 
-      <!-- Interactive Audio Preview Player Bar -->
-      <div class="ref-container ref-white-card px-6 py-7 sm:px-10 sm:py-8">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
-          <div class="text-center sm:text-left">
-            <p class="text-xs font-bold uppercase tracking-widest text-[#1D7A96]">Audio Preview Player</p>
-            <h2 id="playerTitle" class="text-xl sm:text-2xl font-bold text-[#004F63] mt-0.5">
-              Pilgrims With a Living Hope
-            </h2>
-            <p id="playerMeta" class="text-sm sm:text-base italic text-[#0A0D10]/80">
-              1 Peter 1:1–9 &middot; Series: Sojourners &amp; Exiles
-            </p>
-          </div>
-          <button
-            id="playToggleBtn"
-            type="button"
-            class="self-center sm:self-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#004F63] hover:bg-[#1D7A96] text-white font-semibold text-base transition-colors min-w-[140px]"
-          >
-            <svg id="playIcon" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M8 5v14l11-7z" />
-            </svg>
-            <svg id="pauseIcon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M6 5h4v14H6zm8 0h4v14h-4z" />
-            </svg>
-            <span id="playBtnText">Play</span>
-          </button>
-        </div>
-
-        <div class="flex items-center gap-3">
-          <span id="playerCurrentTime" class="text-xs font-semibold tabular-nums text-[#0A0D10] w-10">0:00</span>
-          <input
-            id="playerScrubber"
-            type="range"
-            min="0"
-            max="30"
-            value="0"
-            step="0.1"
-            class="sermon-scrubber w-full cursor-pointer"
-            aria-label="Sermon preview progress"
-          />
-          <span class="text-xs font-semibold tabular-nums text-[#0A0D10] w-10 text-right">0:30</span>
-        </div>
-        <p class="text-xs italic text-[#0A0D10]/70 text-center mt-3">
-          Synthesized ambient chime preview plays locally in your browser; replace with full MP3 sermon recordings anytime.
-        </p>
-      </div>
-
-      <!-- Series Filter Pills -->
-      <div class="ref-container flex flex-wrap items-center justify-center gap-2.5">
-        <button type="button" data-series="all" class="series-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#004F63] text-white border border-[#1D7A96]">
-          All Series
-        </button>
-        <button type="button" data-series="Sojourners & Exiles" class="series-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#11161A] text-white/85 border border-[#1E2A33] hover:border-[#1D7A96]">
-          Sojourners &amp; Exiles
-        </button>
-        <button type="button" data-series="The Gospel in Bulawayo" class="series-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#11161A] text-white/85 border border-[#1E2A33] hover:border-[#1D7A96]">
-          The Gospel in Bulawayo
-        </button>
-        <button type="button" data-series="Walking With Jesus" class="series-filter px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#11161A] text-white/85 border border-[#1E2A33] hover:border-[#1D7A96]">
-          Walking With Jesus
-        </button>
-      </div>
-
-      <!-- Sermon Cards Grid -->
-      <div id="sermonCardsGrid" class="ref-container grid grid-cols-1 md:grid-cols-2 gap-6"></div>
-    </section>
 
     <!-- =========================================================
          VIEW 4: MINISTRIES (Exact layout matching Screenshots 7 & 8)
